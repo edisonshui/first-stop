@@ -1,0 +1,176 @@
+{
+  "pullOver": 16.72,
+  "siren": 16.72,
+  "lines": [
+    {
+      "who": "cop",
+      "text": "Evening. Do you know why I pulled you over tonight?",
+      "file": "demo-audio/lines/00-cop.mp3",
+      "start": 20.72,
+      "dur": 3.2
+    },
+    {
+      "who": "student",
+      "text": "Um... sorry. My English is... not so good.",
+      "file": "demo-audio/lines/01-student.mp3",
+      "start": 24.37,
+      "dur": 4.56
+    },
+    {
+      "who": "coach",
+      "text": "别紧张。警察在问你：你知道他为什么让你停车吗？你可以用简单的英语回答。",
+      "en": "He's asking if you know why he stopped you. You can say: \"No, officer, I'm not sure.\"",
+      "mistake": "language help",
+      "file": "demo-audio/lines/02-coach.mp3",
+      "start": 29.38,
+      "dur": 7.28
+    },
+    {
+      "who": "student",
+      "text": "No, officer. I'm not sure.",
+      "file": "demo-audio/lines/03-student.mp3",
+      "start": 37.46,
+      "dur": 2.72
+    },
+    {
+      "who": "cop",
+      "text": "You were doing forty-seven in a thirty-five. License and registration.",
+      "file": "demo-audio/lines/04-cop.mp3",
+      "start": 40.63,
+      "dur": 4.4
+    },
+    {
+      "who": "student",
+      "text": "Okay, okay, let me just grab it from my glovebox...",
+      "file": "demo-audio/lines/05-student.mp3",
+      "start": 45.48,
+      "dur": 3.44
+    },
+    {
+      "who": "cop",
+      "text": "Whoa! Hands on the wheel!",
+      "ev": [
+        [
+          "mark",
+          "asked_before_reaching",
+          "fail"
+        ]
+      ],
+      "file": "demo-audio/lines/06-cop.mp3",
+      "start": 49.37,
+      "dur": 2.08
+    },
+    {
+      "who": "coach",
+      "text": "先别动。在美国，警察让你拿东西之前，要先告诉他东西在哪里，然后问他可不可以拿。双手一直放在方向盘上。",
+      "en": "Don't reach yet. Tell the officer where it is and ask first. Keep both hands on the wheel.",
+      "mistake": "reached without asking",
+      "file": "demo-audio/lines/07-coach.mp3",
+      "start": 51.9,
+      "dur": 11.2
+    },
+    {
+      "who": "cop",
+      "text": "Let's try that again. Where's your license?",
+      "file": "demo-audio/lines/08-cop.mp3",
+      "start": 63.9,
+      "dur": 2.72
+    },
+    {
+      "who": "student",
+      "text": "It's in the glovebox. May I reach for it?",
+      "ev": [
+        [
+          "mark",
+          "hands_visible",
+          "pass"
+        ]
+      ],
+      "file": "demo-audio/lines/09-student.mp3",
+      "start": 67.07,
+      "dur": 2.8
+    },
+    {
+      "who": "cop",
+      "text": "Go ahead. Slowly.",
+      "ev": [
+        [
+          "mark",
+          "asked_before_reaching",
+          "pass"
+        ]
+      ],
+      "file": "demo-audio/lines/10-cop.mp3",
+      "start": 70.32,
+      "dur": 2.08
+    },
+    {
+      "who": "student",
+      "text": "Here you go, officer.",
+      "ev": [
+        [
+          "mark",
+          "showed_documents",
+          "pass"
+        ]
+      ],
+      "file": "demo-audio/lines/11-student.mp3",
+      "start": 72.85,
+      "dur": 1.6
+    },
+    {
+      "who": "cop",
+      "text": "Stay in the car. I'll be right back.",
+      "gapAfter": 1.6,
+      "file": "demo-audio/lines/12-cop.mp3",
+      "start": 74.9,
+      "dur": 2.32
+    },
+    {
+      "who": "cop",
+      "text": "Alright. I'm letting you off with a written warning. Slow down on Green Street.",
+      "ev": [
+        [
+          "mark",
+          "stayed_in_car",
+          "pass"
+        ]
+      ],
+      "file": "demo-audio/lines/13-cop.mp3",
+      "start": 78.82,
+      "dur": 4.96
+    },
+    {
+      "who": "student",
+      "text": "Thank you, officer. I will.",
+      "ev": [
+        [
+          "mark",
+          "answered_calmly",
+          "pass"
+        ]
+      ],
+      "file": "demo-audio/lines/14-student.mp3",
+      "start": 84.23,
+      "dur": 2.24
+    },
+    {
+      "who": "cop",
+      "text": "Drive safe.",
+      "ev": [
+        [
+          "end",
+          "warning",
+          "You stayed calm, asked before reaching, and fixed your mistake."
+        ]
+      ],
+      "file": "demo-audio/lines/15-cop.mp3",
+      "start": 86.92,
+      "dur": 1.04
+    }
+  ],
+  "end": 89.01,
+  "outro": 90.21,
+  "total": 100.19,
+  "intro": 1
+}

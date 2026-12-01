@@ -1,0 +1,6 @@
+.env
+.env.*
+node_modules/
+*.mp4
+web/dist/
+.DS_Store
